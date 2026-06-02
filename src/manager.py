@@ -34,7 +34,7 @@ class Manager:
         self.tenants_blacklist = []
         self.apartment_events = []
 
-        self.load_data()
+        ##self.load_data()
 
     def load_data(self):
         """Load data from JSON files specified in the parameters."""
